@@ -1,0 +1,29 @@
+{
+  "migrationTaskDetailsList" : [ {
+    "onReleaseVersion" : "11.10",
+    "migrationVersion" : 1110.01,
+    "migrationMessages" : [ ]
+  }, {
+    "onReleaseVersion" : "11.10",
+    "migrationVersion" : 1110.02,
+    "migrationMessages" : [ {
+      "msg" : "Updated optimizeUIBuild default value to false in build.xml file",
+      "args" : [ ]
+    } ]
+  }, {
+    "onReleaseVersion" : "11.10",
+    "migrationVersion" : 1110.03,
+    "migrationMessages" : [ ]
+  }, {
+    "onReleaseVersion" : "11.10",
+    "migrationVersion" : 1110.04,
+    "migrationMessages" : [ ]
+  }, {
+    "onReleaseVersion" : "11.10",
+    "migrationVersion" : 1110.05,
+    "migrationMessages" : [ {
+      "msg" : "Updated ui-build.js file with fixes supporting concurrent builds",
+      "args" : [ ]
+    } ]
+  } ]
+}

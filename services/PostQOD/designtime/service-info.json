@@ -1,0 +1,6 @@
+{
+  "id" : "PostQOD",
+  "type" : "RestService",
+  "title" : "PostQOD",
+  "mockEnabled" : false
+}

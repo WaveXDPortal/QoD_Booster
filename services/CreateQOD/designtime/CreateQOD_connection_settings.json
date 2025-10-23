@@ -1,0 +1,45 @@
+{
+  "endpointAddress" : "https://quality-of-service-on-demand.p-eu.rapidapi.com/sessions",
+  "method" : "POST",
+  "headers" : {
+    "X-RapidAPI-Host" : [ "quality-of-service-on-demand.nokia.rapidapi.com" ],
+    "Content-Type" : [ "application/json" ],
+    "X-RapidAPI-Key" : [ "bd84b964f1msh0c3b3fb3e781d61p1c78c2jsnb366b5862354" ]
+  },
+  "redirectEnabled" : true,
+  "requestBody" : "\n{\n\n    \"qosProfile\": \"QOS_U2D2\",\n\n    \"device\": {\n\n        \"phoneNumber\": \"+36718978057\",\n\n        \"ipv4Address\": {\n\n            \"publicAddress\": \"117.35.4.105\",\n\n            \"publicPort\": 0\n\n        }\n\n    },\n\n    \"applicationServer\": {\n\n        \"ipv4Address\": \"117.35.4.105\"\n\n    },\n\n    \"duration\": \"60\"\n\n}",
+  "queryParams" : { },
+  "authDetails" : null,
+  "contentType" : "application/json",
+  "multiParamInfoList" : [ ],
+  "urlBasePath" : "/sessions",
+  "sampleHttpResponseDetails" : {
+    "statusCode" : 201,
+    "headers" : {
+      "access-control-allow-credentials" : [ "true" ],
+      "access-control-allow-origin" : [ "https://www.wavemakeronline.com" ],
+      "content-length" : [ "351" ],
+      "content-type" : [ "application/json" ],
+      "date" : [ "Thu, 17 Apr 2025 10:22:39 GMT" ],
+      "location" : [ "/qod/v0/sessions/2e7d4eee-9cc5-46f6-8466-c3ca9e5ccc0f" ],
+      "ratelimit-limit" : [ "100" ],
+      "ratelimit-remaining" : [ "99" ],
+      "ratelimit-reset" : [ "1" ],
+      "server" : [ "RapidAPI-1.2.8" ],
+      "via" : [ "1.1 kong/3.9.0" ],
+      "x-kong-proxy-latency" : [ "1" ],
+      "x-kong-request-id" : [ "c3f6277e1d930d0138dad419f983ea18" ],
+      "x-kong-upstream-latency" : [ "87" ],
+      "x-rapidapi-provider-latency" : [ "{\"subProviderLatency\": 4, \"subProvider\": \"testcsp\", \"providerLatency\": 81}" ],
+      "x-rapidapi-region" : [ "AWS - ap-southeast-1" ],
+      "x-rapidapi-request-id" : [ "2c79f036373998144a6bfc978f09f7178f985bde73a6156ace9bac833f62b035" ],
+      "x-rapidapi-version" : [ "1.2.8" ],
+      "x-ratelimit-limit-minute" : [ "1500" ],
+      "x-ratelimit-limit-second" : [ "100" ],
+      "x-ratelimit-remaining-minute" : [ "1481" ],
+      "x-ratelimit-remaining-second" : [ "99" ]
+    },
+    "responseBody" : "{\"qosProfile\":\"QOS_U2D2\",\"device\":{\"phoneNumber\":\"+36718978057\",\"ipv4Address\":{\"publicAddress\":\"117.35.4.105\",\"publicPort\":0}},\"applicationServer\":{\"ipv4Address\":\"117.35.4.105\"},\"sessionId\":\"2e7d4eee-9cc5-46f6-8466-c3ca9e5ccc0f\",\"qosStatus\":\"REQUESTED\",\"startedAt\":\"2025-04-17T10:22:39.007558Z\",\"expiresAt\":\"2025-04-17T10:23:39.007558Z\",\"duration\":60}",
+    "convertedResponse" : null
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "swagger" : "2.0",
+  "info" : {
+    "version" : "2.0",
+    "x-WM-USE_PROXY_FOR_WEB" : false,
+    "x-WM-USE_PROXY_FOR_MOBILE" : false,
+    "x-WM-API_ID" : "3494b7e9-04a3-44f0-93c6-539fcd042347",
+    "x-WM-SERVICE_ID" : "restService",
+    "x-WM-SERVICE_TYPE" : "RestService",
+    "x-WM-USE_WITH_CREDENTIALS" : false
+  },
+  "host" : "quality-of-service-on-demand.p-eu.rapidapi.com",
+  "basePath" : "",
+  "tags" : [ {
+    "name" : "RestServiceVirtualController",
+    "description" : "Rest service swagger documentation"
+  } ],
+  "schemes" : [ "https" ],
+  "paths" : {
+    "/CreateQOD/" : {
+      "post" : {
+        "tags" : [ "RestServiceVirtualController" ],
+        "operationId" : "CreateQOD_RestServiceVirtualController-invoke",
+        "consumes" : [ "application/json" ],
+        "produces" : [ "application/json" ],
+        "parameters" : [ {
+          "name" : "X-RapidAPI-Host",
+          "in" : "header",
+          "description" : "X-RapidAPI-Host",
+          "required" : false,
+          "type" : "string",
+          "items" : {
+            "type" : "string"
+          },
+          "format" : "string",
+          "x-WM-VARIABLE_KEY" : "",
+          "x-WM-EDITABLE" : false,
+          "x-WM-FULLY_QUALIFIED_TYPE" : "java.lang.String",
+          "x-WM-VARIABLE_TYPE" : "PROMPT"
+        }, {
+          "name" : "Content-Type",
+          "in" : "header",
+          "description" : "Content-Type",
+          "required" : false,
+          "type" : "string",
+          "items" : {
+            "type" : "string"
+          },
+          "format" : "string",
+          "x-WM-VARIABLE_KEY" : "",
+          "x-WM-EDITABLE" : false,
+          "x-WM-FULLY_QUALIFIED_TYPE" : "java.lang.String",
+          "x-WM-VARIABLE_TYPE" : "PROMPT"
+        }, {
+          "name" : "X-RapidAPI-Key",
+          "in" : "header",
+          "description" : "X-RapidAPI-Key",
+          "required" : false,
+          "type" : "string",
+          "items" : {
+            "type" : "string"
+          },
+          "format" : "string",
+          "x-WM-VARIABLE_KEY" : "",
+          "x-WM-EDITABLE" : false,
+          "x-WM-FULLY_QUALIFIED_TYPE" : "java.lang.String",
+          "x-WM-VARIABLE_TYPE" : "PROMPT"
+        }, {
+          "in" : "body",
+          "name" : "RequestBody",
+          "description" : "RequestBody",
+          "required" : false,
+          "schema" : {
+            "$ref" : "#/definitions/RootRequest"
+          },
+          "x-WM-FULLY_QUALIFIED_TYPE" : "java.lang.Object"
+        } ],
+        "responses" : {
+          "200" : {
+            "description" : "Success",
+            "schema" : {
+              "$ref" : "#/definitions/RootResponse"
+            }
+          }
+        },
+        "x-WM-METHOD_NAME" : "invoke",
+        "x-WM-ACCESS_SPECIFIER" : "APP_ONLY"
+      },
+      "x-WM-BASE_PATH" : "/CreateQOD/",
+      "x-WM-TAG" : "RestServiceVirtualController",
+      "x-WM-RELATIVE_PATH" : "",
+      "x-WM-COMPLETE_PATH" : "${rest.CreateQOD.scheme}://${rest.CreateQOD.host}${rest.CreateQOD.basepath}"
+    }
+  },
+  "definitions" : {
+    "Response.device" : {
+      "required" : [ "ipv4Address", "phoneNumber" ],
+      "properties" : {
+        "phoneNumber" : {
+          "type" : "string"
+        },
+        "ipv4Address" : {
+          "$ref" : "#/definitions/Response.ipv4Address"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "CreateQOD.Response.device",
+      "x-WM-TAGS" : [ "RestServiceVirtualController" ]
+    },
+    "Request.device" : {
+      "required" : [ "ipv4Address", "phoneNumber" ],
+      "properties" : {
+        "phoneNumber" : {
+          "type" : "string"
+        },
+        "ipv4Address" : {
+          "$ref" : "#/definitions/Request.ipv4Address"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "CreateQOD.Request.device",
+      "x-WM-TAGS" : [ "RestServiceVirtualController" ]
+    },
+    "Request.applicationServer" : {
+      "required" : [ "ipv4Address" ],
+      "properties" : {
+        "ipv4Address" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "CreateQOD.Request.applicationServer",
+      "x-WM-TAGS" : [ "RestServiceVirtualController" ]
+    },
+    "Response.ipv4Address" : {
+      "required" : [ "publicAddress", "publicPort" ],
+      "properties" : {
+        "publicPort" : {
+          "type" : "integer",
+          "format" : "int32"
+        },
+        "publicAddress" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "CreateQOD.Response.ipv4Address",
+      "x-WM-TAGS" : [ "RestServiceVirtualController" ]
+    },
+    "RootRequest" : {
+      "required" : [ "applicationServer", "device", "duration", "qosProfile" ],
+      "properties" : {
+        "duration" : {
+          "type" : "string"
+        },
+        "qosProfile" : {
+          "type" : "string"
+        },
+        "applicationServer" : {
+          "$ref" : "#/definitions/Request.applicationServer"
+        },
+        "device" : {
+          "$ref" : "#/definitions/Request.device"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "CreateQOD.RootRequest",
+      "x-WM-TAGS" : [ "RestServiceVirtualController" ]
+    },
+    "Response.applicationServer" : {
+      "required" : [ "ipv4Address" ],
+      "properties" : {
+        "ipv4Address" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "CreateQOD.Response.applicationServer",
+      "x-WM-TAGS" : [ "RestServiceVirtualController" ]
+    },
+    "Request.ipv4Address" : {
+      "required" : [ "publicAddress", "publicPort" ],
+      "properties" : {
+        "publicPort" : {
+          "type" : "integer",
+          "format" : "int32"
+        },
+        "publicAddress" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "CreateQOD.Request.ipv4Address",
+      "x-WM-TAGS" : [ "RestServiceVirtualController" ]
+    },
+    "RootResponse" : {
+      "required" : [ "applicationServer", "device", "duration", "expiresAt", "qosProfile", "qosStatus", "sessionId", "startedAt" ],
+      "properties" : {
+        "duration" : {
+          "type" : "integer",
+          "format" : "int32"
+        },
+        "qosProfile" : {
+          "type" : "string"
+        },
+        "qosStatus" : {
+          "type" : "string"
+        },
+        "applicationServer" : {
+          "$ref" : "#/definitions/Response.applicationServer"
+        },
+        "startedAt" : {
+          "type" : "string"
+        },
+        "sessionId" : {
+          "type" : "string"
+        },
+        "device" : {
+          "$ref" : "#/definitions/Response.device"
+        },
+        "expiresAt" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "CreateQOD.RootResponse",
+      "x-WM-TAGS" : [ "RestServiceVirtualController" ]
+    }
+  }
+}

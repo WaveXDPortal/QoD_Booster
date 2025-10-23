@@ -1,0 +1,27 @@
+{
+  "endpointAddress" : "https://nac-mountebankapi.wavemakeronline.com/sessions",
+  "method" : "POST",
+  "headers" : { },
+  "redirectEnabled" : true,
+  "requestBody" : "{\n          \"qosProfile\": \"test\",\n          \"device\": {\n            \"phoneNumber\": \"test\",\n            \"networkAccessIdentifier\": \"test\",\n            \"ipv4Address\": {\n              \"publicAddress\": \" IP\",\n              \"publicPort\": 0\n            }\n          },\n          \"applicationServer\": {\n            \"ipv4Address\": \"IP\"\n          },\n          \"duration\": \"60\"\n        }\n      ",
+  "queryParams" : { },
+  "authDetails" : null,
+  "contentType" : "application/json",
+  "multiParamInfoList" : [ ],
+  "urlBasePath" : "",
+  "sampleHttpResponseDetails" : {
+    "statusCode" : 200,
+    "headers" : {
+      "Server" : [ "nginx/1.27.3" ],
+      "Date" : [ "Fri, 18 Apr 2025 13:50:47 GMT" ],
+      "Content-Type" : [ "application/json" ],
+      "Transfer-Encoding" : [ "chunked" ],
+      "Connection" : [ "keep-alive" ],
+      "Strict-Transport-Security" : [ "max-age=31536000; includeSubDomains; preload" ],
+      "Access-Control-Allow-Methods" : [ "*" ],
+      "Access-Control-Allow-Headers" : [ "*" ]
+    },
+    "responseBody" : "{\"qosProfile\":\"DOWNLINK_S_UPLINK_S\",\"device\":{\"phoneNumber\":{},\"networkAccessIdentifier\":\"\",\"ipv4Address\":{\"publicAddress\":\"\",\"privateAddress\":\"\",\"publicPort\":\"\"},\"ipv6Address\":\"\"},\"devicePorts\":{\"ranges\":{\"0\":{\"from\":0,\"to\":0}},\"ports\":\"\"},\"applicationServer\":{\"ipv4Address\":\"\",\"ipv6Address\":\"\"},\"applicationServerPorts\":{\"ranges\":{\"0\":{\"from\":0,\"to\":0}},\"ports\":\"\"},\"webhook\":{\"notificationUrl\":\"\",\"notificationAuthToken\":\"\"},\"notificationUrl\":\"\",\"notificationAuthToken\":\"\",\"sessionId\":\"testQOSSession\",\"qosStatus\":\"REQUESTED\",\"startedAt\":\"\",\"expiresAt\":\"\",\"duration\":0}",
+    "convertedResponse" : null
+  }
+}

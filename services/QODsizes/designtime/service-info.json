@@ -1,0 +1,8 @@
+{
+  "id" : "QODsizes",
+  "type" : "JavaService",
+  "packageNames" : [ "com.wavemaker.qodbooster.qodsizes" ],
+  "serviceClassNames" : [ "com.wavemaker.qodbooster.qodsizes.QODsizes" ],
+  "title" : "QODsizes",
+  "mockEnabled" : false
+}
